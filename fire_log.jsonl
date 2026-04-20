@@ -1,0 +1,29 @@
+{"timestamp": "2026-04-19 16:40:33", "event": "FIRE DETECTED", "confidence": "0.50", "source": "Fire Cam"}
+{"timestamp": "2026-04-19 16:40:44", "event": "FIRE DETECTED", "confidence": "0.68", "source": "Jungle Cam"}
+{"timestamp": "2026-04-19 16:41:34", "event": "FIRE DETECTED", "confidence": "0.51", "source": "Battery Cam"}
+{"timestamp": "2026-04-19 16:42:22", "event": "FIRE DETECTED", "confidence": "0.46", "source": "Transformer"}
+{"timestamp": "2026-04-19 16:43:06", "event": "FIRE DETECTED", "confidence": "0.59", "source": "Windmill Cam"}
+{"timestamp": "2026-04-19 16:44:41", "event": "FIRE DETECTED", "confidence": "0.69", "source": "Windmill Cam"}
+{"timestamp": "2026-04-19 16:45:26", "event": "FIRE DETECTED", "confidence": "0.69", "source": "Windmill Cam"}
+{"timestamp": "2026-04-19 16:45:43", "event": "FIRE DETECTED", "confidence": "0.41", "source": "Transformer"}
+{"timestamp": "2026-04-19 16:47:22", "event": "FIRE DETECTED", "confidence": "0.68", "source": "Jungle Cam"}
+{"timestamp": "2026-04-19 16:47:54", "event": "FIRE DETECTED", "confidence": "0.29", "source": "Battery Cam"}
+{"timestamp": "2026-04-19 16:48:42", "event": "FIRE DETECTED", "confidence": "0.69", "source": "Windmill Cam"}
+{"timestamp": "2026-04-19 16:48:59", "event": "FIRE DETECTED", "confidence": "0.41", "source": "Transformer"}
+{"timestamp": "2026-04-19 16:55:44", "event": "FIRE DETECTED", "confidence": "0.71", "source": "Windmill Cam"}
+{"timestamp": "2026-04-19 16:55:55", "event": "FIRE DETECTED", "confidence": "0.68", "source": "Jungle Cam"}
+{"timestamp": "2026-04-19 16:56:22", "event": "FIRE DETECTED", "confidence": "0.41", "source": "Transformer"}
+{"timestamp": "2026-04-19 17:49:22", "event": "FIRE DETECTED", "confidence": "0.51", "source": "Fire Cam"}
+{"timestamp": "2026-04-19 17:49:42", "event": "FIRE DETECTED", "confidence": "0.68", "source": "Jungle Cam"}
+{"timestamp": "2026-04-19 17:49:51", "event": "FIRE DETECTED", "confidence": "0.29", "source": "Battery Cam"}
+{"timestamp": "2026-04-19 17:50:24", "event": "FIRE DETECTED", "confidence": "0.41", "source": "Transformer"}
+{"timestamp": "2026-04-19 17:50:32", "event": "FIRE DETECTED", "confidence": "0.69", "source": "Windmill Cam"}
+{"timestamp": "2026-04-20 10:46:14", "event": "FIRE DETECTED", "confidence": "0.28", "source": "Fire Cam"}
+{"timestamp": "2026-04-20 10:46:47", "event": "FIRE DETECTED", "confidence": "0.68", "source": "Jungle Cam"}
+{"timestamp": "2026-04-20 10:47:32", "event": "FIRE DETECTED", "confidence": "0.29", "source": "Battery Cam"}
+{"timestamp": "2026-04-20 10:48:01", "event": "FIRE DETECTED", "confidence": "0.41", "source": "Transformer"}
+{"timestamp": "2026-04-20 10:55:29", "event": "FIRE DETECTED", "confidence": "0.28", "source": "Fire Cam"}
+{"timestamp": "2026-04-20 10:56:01", "event": "FIRE DETECTED", "confidence": "0.68", "source": "Jungle Cam"}
+{"timestamp": "2026-04-20 10:56:37", "event": "FIRE DETECTED", "confidence": "0.29", "source": "Battery Cam"}
+{"timestamp": "2026-04-20 10:57:13", "event": "FIRE DETECTED", "confidence": "0.41", "source": "Transformer"}
+{"timestamp": "2026-04-20 10:57:51", "event": "FIRE DETECTED", "confidence": "0.69", "source": "Windmill Cam"}
